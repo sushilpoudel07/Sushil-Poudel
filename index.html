@@ -6,136 +6,215 @@
 <title>Sushil Poudel | Data & Business Analyst Portfolio</title>
 <meta name="description" content="Portfolio of Sushil Poudel: Bachelor of Business Information Systems graduate in Sydney seeking Data Analyst and Business Analyst roles.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2f6f8;--panel:#e3ecf0;--ink:#14262e;--muted:#4b6068;--accent:#0b6b78;--line:#c3d3d9;--on-accent:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1b20;--panel:#172830;--ink:#e6eff2;--muted:#9bb2ba;--accent:#52c1cf;--line:#2a414a;--on-accent:#0f1b20}}
+:root{--bg:#f4f7f9;--card:#fff;--ink:#14262e;--muted:#52666e;--accent:#0b7a8a;--accent2:#1fb5a0;--line:#dbe5e9;--chip:#e6f3f5;--shadow:0 6px 24px rgba(15,50,60,.08)}
+@media (prefers-color-scheme:dark){:root{--bg:#0b161a;--card:#13242a;--ink:#e6eff2;--muted:#9bb2ba;--accent:#52c1cf;--accent2:#3dd6bd;--line:#264049;--chip:#1b333b;--shadow:0 6px 24px rgba(0,0,0,.35)}}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
-h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-in{animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.25;margin:0}
 a{color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{display:grid;grid-template-columns:300px 1fr;gap:56px;max-width:1080px;margin:0 auto;padding:48px 24px}
-aside{position:sticky;top:32px;align-self:start}
-.photo{width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid var(--accent);background:var(--panel);display:block}
-.initials{width:200px;height:200px;border-radius:50%;border:4px solid var(--accent);background:var(--panel);display:none;align-items:center;justify-content:center;font:700 56px Sora,sans-serif;color:var(--accent)}
-h1{font-size:2.1rem;margin-top:22px}
-.role{color:var(--muted);margin:8px 0 20px}
-.links{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;list-style:none}
-.btn{display:inline-block;padding:10px 18px;border-radius:6px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:600}
-.btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-section{padding:0 0 40px}
-section+section{border-top:1px solid var(--line);padding-top:36px}
-h2{font-size:1.45rem;margin-bottom:16px}
-h3{font-size:1.05rem}
-.meta{color:var(--muted);margin:2px 0 8px}
-.item{margin-bottom:24px}
-ul{padding-left:20px;margin:8px 0}
-li{margin-bottom:4px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
-.tags li{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px 12px;margin:0;font-size:.95rem}
-.skillgroup{margin-bottom:18px}
-.skillgroup h3{margin-bottom:8px}
-.project{background:var(--panel);border-left:5px solid var(--accent);padding:20px 22px;border-radius:0 8px 8px 0}
-footer{color:var(--muted);font-size:.9rem;padding-top:8px}
-@media (max-width:820px){.wrap{grid-template-columns:1fr;gap:32px;padding:32px 20px}aside{position:static}}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
+
+/* hero */
+.hero{background:linear-gradient(135deg,#06222a 0%,#0b4a57 55%,#118a8a 100%);color:#fff;padding:72px 24px 90px}
+.hero-in{max-width:960px;margin:0 auto;display:flex;align-items:center;gap:48px;animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pic{flex:none;width:220px;height:220px;border-radius:50%;padding:6px;background:linear-gradient(135deg,#52e0c8,#fff 60%,#52c1cf);box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.pic img,.initials{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;background:#0b4a57}
+.initials{display:none;align-items:center;justify-content:center;font:800 64px Sora,sans-serif;color:#fff}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;letter-spacing:-.02em}
+.hero .role{font-size:1.25rem;margin:10px 0 4px;color:#bfeff0;font-weight:600}
+.hero .loc{margin:0 0 26px;color:#a7cfd4}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.main{background:#fff;color:#06222a}
+.btn.ghost{border:2px solid rgba(255,255,255,.7);color:#fff}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+nav ul{max-width:960px;margin:0 auto;padding:0 16px;list-style:none;display:flex;gap:4px;overflow-x:auto}
+nav a{display:block;padding:16px 14px;color:var(--muted);text-decoration:none;font-weight:600;white-space:nowrap;border-bottom:3px solid transparent}
+nav a:hover{color:var(--accent);border-color:var(--accent)}
+
+/* content */
+main{max-width:960px;margin:0 auto;padding:16px 24px 40px}
+section{padding-top:48px}
+h2{font-size:1.6rem;margin-bottom:22px;display:flex;align-items:center;gap:14px}
+h2::before{content:"";width:34px;height:5px;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+h3{font-size:1.08rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px;box-shadow:var(--shadow)}
+.meta{color:var(--muted);margin:2px 0 10px;font-size:.97rem}
+ul.plain{padding-left:20px;margin:8px 0 0}
+ul.plain li{margin-bottom:5px}
+
+/* project */
+.project{border-left:6px solid var(--accent2)}
+.project .tag{display:inline-block;background:var(--chip);color:var(--accent);font-weight:600;font-size:.88rem;padding:3px 12px;border-radius:999px;margin-bottom:10px}
+
+/* skills */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:12px 0 0;list-style:none}
+.chips li{background:var(--chip);color:var(--ink);border-radius:999px;padding:4px 14px;font-size:.93rem}
+
+/* timeline */
+.timeline{position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;background:linear-gradient(var(--accent),var(--accent2));border-radius:2px}
+.job{position:relative;margin-bottom:22px}
+.job::before{content:"";position:absolute;left:-34px;top:30px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:4px solid var(--accent)}
+.now{background:var(--accent);color:#fff;font-size:.78rem;font-weight:600;padding:2px 10px;border-radius:999px;margin-left:8px;vertical-align:middle}
+.edu{display:grid;gap:16px}
+.edu .card{padding:20px 26px}
+
+.resume-frame{width:100%;height:80vh;min-height:520px;border:1px solid var(--line);border-radius:10px;background:#fff;display:block}
+.resume-note{color:var(--muted);font-size:.95rem;margin:14px 0 0}
+footer{max-width:960px;margin:0 auto;padding:10px 24px 48px;color:var(--muted);text-align:center;font-size:.92rem}
+@media (max-width:760px){
+  .hero{padding:48px 20px 60px}
+  .hero-in{flex-direction:column;text-align:center;gap:26px}
+  .btns{justify-content:center}
+  .grid{grid-template-columns:1fr}
+  .card{padding:22px 20px}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
 
-<aside>
-  <!-- Photo: upload your picture to the same folder as this file and name it profile.jpg (or profile.jpeg) -->
-  <img class="photo" id="profilePic" src="profile.jpg" alt="Photo of Sushil Poudel" width="200" height="200">
-  <div class="initials" id="initials" aria-hidden="true">SP</div>
-  <h1>Sushil Poudel</h1>
-  <p class="role">Aspiring Data Analyst and Business Analyst<br>Sydney, NSW</p>
-  <ul class="links">
-    <li><a href="mailto:sushilpoudel07@gmail.com">sushilpoudel07@gmail.com</a></li>
-    <li><a href="https://www.linkedin.com/in/sushil-poudel-10468619a/" target="_blank" rel="noopener">LinkedIn profile</a></li>
-    <li><a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener">GitHub profile</a></li>
-  </ul>
-  <div class="btns">
-    <!-- Resume files: keep these names in the same folder as this file -->
-    <a class="btn" href="resume.pdf" download>Download resume (PDF)</a>
-    <a class="btn alt" href="resume.docx" download>Word version</a>
+<header class="hero">
+  <div class="hero-in">
+    <!-- Photo: put profile.jpg (or profile.jpeg) in the same folder as this file -->
+    <div class="pic">
+      <img id="profilePic" src="profile.jpg" alt="Photo of Sushil Poudel" width="208" height="208">
+      <div class="initials" id="initials" aria-hidden="true">SP</div>
+    </div>
+    <div>
+      <h1>Sushil Poudel</h1>
+      <p class="role">Aspiring Data Analyst and Business Analyst</p>
+      <p class="loc">Sydney, NSW</p>
+      <div class="btns">
+        <!-- Resume files: keep these names in the same folder as this file -->
+        <a class="btn main" href="resume.pdf" download>Download resume (PDF)</a>
+        <a class="btn ghost" href="resume.docx" download>Word version</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/sushil-poudel-10468619a/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
   </div>
-</aside>
+</header>
+
+<nav aria-label="Sections">
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#project">Project</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
 
 <main>
   <section id="about">
     <h2>About me</h2>
-    <p>I hold a Bachelor of Business Information Systems from the Australian Institute of Higher Education, an Advanced Diploma of Information Technology (Telecommunications Network Engineering) and a Diploma of Network Security. I am looking for a Data Analyst or Business Analyst role.</p>
-    <p>My studies cover networks, databases and business systems. My work in cafés, restaurants and aged care has built my communication, time management and teamwork. I want to use my analytical and problem-solving skills to help an organisation make informed decisions.</p>
+    <div class="card">
+      <p style="margin-top:0">I hold a Bachelor of Business Information Systems from the Australian Institute of Higher Education, an Advanced Diploma of Information Technology (Telecommunications Network Engineering) and a Diploma of Network Security. I am looking for a Data Analyst or Business Analyst role.</p>
+      <p style="margin-bottom:0">My studies cover networks, databases and business systems. My work in cafés, restaurants and aged care has built my communication, time management and teamwork. I want to use my analytical and problem-solving skills to help an organisation make informed decisions.</p>
+    </div>
   </section>
 
   <section id="project">
     <h2>Capstone project</h2>
-    <div class="project">
+    <div class="card project">
+      <span class="tag">Team of four</span>
       <h3>Mood Check website</h3>
-      <p class="meta">Group project, team of four</p>
       <p>A website built as our capstone project. I worked on both the front end and the back end and connected them so the site works from start to finish.</p>
-      <p><a href="https://github.com/YOUR-GITHUB-USERNAME/mood-check-website" target="_blank" rel="noopener">View the code on GitHub</a></p>
+      <p style="margin-bottom:0"><a href="https://github.com/YOUR-GITHUB-USERNAME/mood-check-website" target="_blank" rel="noopener">View the code on GitHub</a></p>
     </div>
   </section>
 
   <section id="skills">
     <h2>Skills</h2>
-    <div class="skillgroup"><h3>Data and reporting</h3>
-      <ul class="tags"><li>Microsoft Excel</li><li>Data entry and organising</li><li>Calculations and reporting</li><li>Stock counts and sales reports</li></ul></div>
-    <div class="skillgroup"><h3>Networking and security</h3>
-      <ul class="tags"><li>Network security fundamentals</li><li>Telecommunications network engineering</li><li>Network configuration and troubleshooting</li></ul></div>
-    <div class="skillgroup"><h3>Web development</h3>
-      <ul class="tags"><li>Website design and development</li><li>Front end and back end</li><li>Visual Studio Code</li></ul></div>
-    <div class="skillgroup"><h3>Tools and workplace</h3>
-      <ul class="tags"><li>Windows</li><li>Word, PowerPoint, Outlook</li><li>Communication</li><li>Teamwork</li><li>Time management</li><li>Nepali and English</li></ul></div>
+    <div class="grid">
+      <div class="card"><h3>Data and reporting</h3>
+        <ul class="chips"><li>Microsoft Excel</li><li>Data entry</li><li>Calculations</li><li>Reporting</li><li>Stock counts</li></ul></div>
+      <div class="card"><h3>Networking and security</h3>
+        <ul class="chips"><li>Network security</li><li>Telecommunications</li><li>Network configuration</li><li>Troubleshooting</li></ul></div>
+      <div class="card"><h3>Web development</h3>
+        <ul class="chips"><li>Website design</li><li>Front end</li><li>Back end</li><li>Visual Studio Code</li></ul></div>
+      <div class="card"><h3>Tools and workplace</h3>
+        <ul class="chips"><li>Windows</li><li>Word</li><li>PowerPoint</li><li>Outlook</li><li>Communication</li><li>Teamwork</li><li>Time management</li><li>Nepali</li><li>English</li></ul></div>
+    </div>
   </section>
 
   <section id="experience">
     <h2>Work experience</h2>
-    <div class="item"><h3>Assistant in Nursing (AIN)</h3>
-      <p class="meta">Montana Nursing Home, Mosman NSW | Sep 2025 to present</p>
-      <ul><li>Supported residents with daily living activities with dignity, respect and care</li>
-      <li>Recorded resident information and care notes accurately, following privacy and confidentiality requirements</li>
-      <li>Worked with nurses and allied staff and passed on changes in residents' needs promptly</li>
-      <li>Followed infection control, work health and safety procedures and organisational policies</li></ul></div>
-    <div class="item"><h3>Barista and All-rounder</h3>
-      <p class="meta">Panetta, Marrickville NSW | Sep 2023 to Aug 2026</p>
-      <ul><li>Prepared and served coffee and food quickly and consistently during peak periods</li>
-      <li>Handled customer enquiries and special requests</li>
-      <li>Processed orders and payments accurately through the Point of Sale system and balanced end-of-shift tasks</li>
-      <li>Followed daily hygiene, safety and presentation standards</li></ul></div>
-    <div class="item"><h3>Waiter</h3>
-      <p class="meta">Grumpy Italian, Leichhardt NSW | May 2021 to present</p>
-      <ul><li>Took orders and processed them through the Point of Sale system</li>
-      <li>Provided food and beverage service and kept customer areas presentable</li>
-      <li>Worked closely with kitchen and floor staff to deliver a smooth dining experience</li></ul></div>
+    <div class="timeline">
+      <div class="job card"><h3>Assistant in Nursing (AIN)<span class="now">Current</span></h3>
+        <p class="meta">Montana Nursing Home, Mosman NSW | Sep 2025 to present</p>
+        <ul class="plain"><li>Supported residents with daily living activities with dignity, respect and care</li>
+        <li>Recorded resident information and care notes accurately, following privacy and confidentiality requirements</li>
+        <li>Worked with nurses and allied staff and passed on changes in residents' needs promptly</li>
+        <li>Followed infection control, work health and safety procedures and organisational policies</li></ul></div>
+      <div class="job card"><h3>Waiter<span class="now">Current</span></h3>
+        <p class="meta">Grumpy Italian, Leichhardt NSW | May 2021 to present</p>
+        <ul class="plain"><li>Took orders and processed them through the Point of Sale system</li>
+        <li>Provided food and beverage service and kept customer areas presentable</li>
+        <li>Worked closely with kitchen and floor staff to deliver a smooth dining experience</li></ul></div>
+      <div class="job card"><h3>Barista and All-rounder</h3>
+        <p class="meta">Panetta, Marrickville NSW | Sep 2023 to Aug 2026</p>
+        <ul class="plain"><li>Prepared and served coffee and food quickly and consistently during peak periods</li>
+        <li>Handled customer enquiries and special requests</li>
+        <li>Processed orders and payments accurately through the Point of Sale system and balanced end-of-shift tasks</li>
+        <li>Followed daily hygiene, safety and presentation standards</li></ul></div>
+    </div>
   </section>
 
   <section id="education">
     <h2>Education</h2>
-    <div class="item"><h3>ACS Professional Year Program, ICT</h3>
-      <p class="meta">QIBA, Sydney Campus | Jul 2026 to present</p>
-      <p>A work-readiness program for ICT graduates covering business communication, workplace relations, WHS, report writing and presentation skills.</p></div>
-    <div class="item"><h3>Bachelor of Business Information Systems</h3>
-      <p class="meta">Australian Institute of Higher Education (AIH), Sydney NSW | 2024 to 2026</p></div>
-    <div class="item"><h3>Advanced Diploma of Information Technology (Telecommunications Network Engineering)</h3>
-      <p class="meta">Abbey Institute, Sydney NSW | 2022 to 2024</p></div>
-    <div class="item"><h3>Diploma of Network Security</h3>
-      <p class="meta">SABT, Sydney NSW | 2019 to 2021</p></div>
+    <div class="edu">
+      <div class="card"><h3>ACS Professional Year Program, ICT<span class="now">Current</span></h3>
+        <p class="meta">QIBA, Sydney Campus | Jul 2026 to present</p>
+        <p style="margin:0">A work-readiness program for ICT graduates covering business communication, workplace relations, WHS, report writing and presentation skills.</p></div>
+      <div class="card"><h3>Bachelor of Business Information Systems</h3>
+        <p class="meta" style="margin:0">Australian Institute of Higher Education (AIH), Sydney NSW | 2024 to 2026</p></div>
+      <div class="card"><h3>Advanced Diploma of Information Technology (Telecommunications Network Engineering)</h3>
+        <p class="meta" style="margin:0">Abbey Institute, Sydney NSW | 2022 to 2024</p></div>
+      <div class="card"><h3>Diploma of Network Security</h3>
+        <p class="meta" style="margin:0">SABT, Sydney NSW | 2019 to 2021</p></div>
+    </div>
+  </section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <div class="card">
+      <div class="btns" style="margin-bottom:18px">
+        <a class="btn main" style="background:var(--accent);color:#fff" href="resume.pdf" download>Download PDF</a>
+        <a class="btn ghost" style="color:var(--accent);border-color:var(--accent)" href="resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
+        <a class="btn ghost" style="color:var(--accent);border-color:var(--accent)" href="resume.docx" download>Word version</a>
+      </div>
+      <!-- Embedded resume: file name must be resume.pdf in the same folder -->
+      <iframe class="resume-frame" src="resume.pdf#view=FitH" title="Sushil Poudel resume"></iframe>
+      <p class="resume-note">If the resume does not show on your phone, use the Open in new tab or Download PDF button.</p>
+    </div>
   </section>
 
   <section id="contact">
     <h2>Contact</h2>
-    <p>I am open to Data Analyst and Business Analyst opportunities in Sydney. Email me at <a href="mailto:sushilpoudel07@gmail.com">sushilpoudel07@gmail.com</a> or message me on <a href="https://www.linkedin.com/in/sushil-poudel-10468619a/" target="_blank" rel="noopener">LinkedIn</a>.</p>
-    <p>References are available on request.</p>
+    <div class="card">
+      <p style="margin-top:0">I am open to Data Analyst and Business Analyst opportunities in Sydney.</p>
+      <div class="btns">
+        <a class="btn main" style="background:var(--accent);color:#fff" href="mailto:sushilpoudel07@gmail.com">Email me</a>
+        <a class="btn ghost" style="color:var(--accent);border-color:var(--accent)" href="https://www.linkedin.com/in/sushil-poudel-10468619a/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" style="color:var(--accent);border-color:var(--accent)" href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="meta" style="margin:16px 0 0">References are available on request.</p>
+    </div>
   </section>
-  <footer>&copy; <span id="yr">2026</span> Sushil Poudel</footer>
 </main>
-</div>
+<footer>&copy; <span id="yr">2026</span> Sushil Poudel</footer>
 
 <script>
 // Profile picture: tries profile.jpg, then profile.jpeg, then shows initials
